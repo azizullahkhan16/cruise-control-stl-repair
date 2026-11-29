@@ -1,0 +1,54 @@
+{
+  "n_traces": 50,
+  "seed": 2026,
+  "requirements": {
+    "R1-settle": {
+      "text": "Whenever the speed error exceeds 5 km/h, it falls below 1 km/h within 10 s.",
+      "formula": "always[0:45]((err > 5) implies (eventually[0:10](err < 1)))",
+      "baseline": {
+        "pass_rate": 1.0,
+        "min_robustness": 0.8907219630562793,
+        "median_robustness": 0.9822850827970946,
+        "worst_scenario": 18
+      },
+      "updated": {
+        "pass_rate": 0.58,
+        "min_robustness": -4.624717782278907,
+        "median_robustness": 0.15408202749193833,
+        "worst_scenario": 33
+      }
+    },
+    "R2-overshoot": {
+      "text": "The car never goes more than 4 km/h past the target speed (above a raised target, below a lowered one).",
+      "formula": "always[0:90](over <= 4)",
+      "baseline": {
+        "pass_rate": 1.0,
+        "min_robustness": 0.9671620743359881,
+        "median_robustness": 2.546750212245911,
+        "worst_scenario": 15
+      },
+      "updated": {
+        "pass_rate": 0.72,
+        "min_robustness": -4.555186153650034,
+        "median_robustness": 1.3508778351114898,
+        "worst_scenario": 15
+      }
+    },
+    "R3-hold": {
+      "text": "From 20 s on, the speed stays within 4 km/h of the target, hills included.",
+      "formula": "always[20:90](err <= 4)",
+      "baseline": {
+        "pass_rate": 1.0,
+        "min_robustness": 0.9671620743359881,
+        "median_robustness": 2.443988727952501,
+        "worst_scenario": 15
+      },
+      "updated": {
+        "pass_rate": 0.48,
+        "min_robustness": -4.555186153650034,
+        "median_robustness": -0.28740757098384506,
+        "worst_scenario": 15
+      }
+    }
+  }
+}

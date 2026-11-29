@@ -1,0 +1,18 @@
+
+Part A: choosing a repair on the 50-trace suite
+  original always[0:45]((err > 5) implies (eventually[0:10](err < 1)))  suite rob -4.62, fires on 86%
+  grid: 2002 candidates, 1279 correct (143 of them vacuous, 321 self-satisfying)
+  max_robustness   always[0:45]((err > 60) implies (eventually[0:25](err < 20)))  rob 20.00  fires 0%  dist 6.40  held-out pass 100%  VACUOUS
+  nearest_correct  always[0:45]((err > 6) implies (eventually[0:18](err < 1)))  rob 0.30  fires 74%  dist 0.77  held-out pass 100%  
+  desirable        always[0:45]((err > 6) implies (eventually[0:18](err < 1)))  rob 0.30  fires 74%  dist 0.77  held-out pass 100%  
+
+Part B: falsification-guided repair vs adding random traces
+  round 0: suite  8 | falsification-guided (trig 5, 12 s, tol 1) held-out 77% | random (trig 5, 12 s, tol 1) held-out 77% | falsifier min rob -3.39
+  round 1: suite  9 | falsification-guided (trig 5, 18 s, tol 1) held-out 99% | random (trig 5, 15 s, tol 1) held-out 94% | falsifier min rob -3.39
+  round 2: suite 10 | falsification-guided (trig 12, 10 s, tol 1) held-out 80% | random (trig 5, 15 s, tol 1) held-out 94% | falsifier min rob -5.78
+  round 3: suite 11 | falsification-guided (trig 5, 25 s, tol 1) held-out 100% | random (trig 5, 15 s, tol 1) held-out 94% | falsifier min rob -0.41
+  round 4: suite 12 | falsification-guided (trig 5, 30 s, tol 1) held-out 100% | random (trig 5, 15 s, tol 1) held-out 94% | falsifier min rob +0.25
+  no counterexample found in 180 simulations; stopping.
+  random suite with the same simulation budget (8+900 traces): (trig 6, 20 s, tol 1) held-out 100%
+  fresh falsifier vs falsification_guided: min rob -0.41 (v0_kmh=100.0, target_kmh=60.0, grade_pct=7.0, t_hill=35.9, hill_len=12.5)
+  fresh falsifier vs same_budget_random: min rob +0.41 (v0_kmh=100.0, target_kmh=103.3, grade_pct=2.2, t_hill=31.3, hill_len=5.6)

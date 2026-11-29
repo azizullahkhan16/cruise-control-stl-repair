@@ -1,0 +1,301 @@
+{
+  "part_a": {
+    "original": {
+      "trigger": 5.0,
+      "deadline": 10.0,
+      "tolerance": 1.0,
+      "formula": "always[0:45]((err > 5) implies (eventually[0:10](err < 1)))",
+      "suite_robustness": -4.625,
+      "activation": 0.86,
+      "distance": 0.0,
+      "vacuous": false,
+      "self_satisfying": false
+    },
+    "grid_size": 2002,
+    "n_correct": 1279,
+    "n_correct_vacuous": 143,
+    "n_correct_self_satisfying": 321,
+    "picks": {
+      "max_robustness": {
+        "trigger": 60.0,
+        "deadline": 25.0,
+        "tolerance": 20.0,
+        "formula": "always[0:45]((err > 60) implies (eventually[0:25](err < 20)))",
+        "suite_robustness": 19.997,
+        "activation": 0.0,
+        "distance": 6.397,
+        "vacuous": true,
+        "self_satisfying": false,
+        "heldout": {
+          "pass_rate": 1.0,
+          "min_robustness": 19.99254239491445
+        }
+      },
+      "nearest_correct": {
+        "trigger": 6.0,
+        "deadline": 18.0,
+        "tolerance": 1.0,
+        "formula": "always[0:45]((err > 6) implies (eventually[0:18](err < 1)))",
+        "suite_robustness": 0.298,
+        "activation": 0.74,
+        "distance": 0.77,
+        "vacuous": false,
+        "self_satisfying": false,
+        "heldout": {
+          "pass_rate": 0.9966666666666667,
+          "min_robustness": -0.026110862246099487
+        }
+      },
+      "desirable": {
+        "trigger": 6.0,
+        "deadline": 18.0,
+        "tolerance": 1.0,
+        "formula": "always[0:45]((err > 6) implies (eventually[0:18](err < 1)))",
+        "suite_robustness": 0.298,
+        "activation": 0.74,
+        "distance": 0.77,
+        "vacuous": false,
+        "self_satisfying": false,
+        "heldout": {
+          "pass_rate": 0.9966666666666667,
+          "min_robustness": -0.026110862246099487
+        }
+      }
+    }
+  },
+  "part_b": {
+    "rounds": [
+      {
+        "round": 0,
+        "suite_size": 8,
+        "simulations": 0,
+        "cegis": {
+          "trigger": 5.0,
+          "deadline": 12.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 5) implies (eventually[0:12](err < 1)))",
+          "suite_robustness": 0.111,
+          "activation": 1.0,
+          "distance": 0.182,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 0.77,
+            "min_robustness": -2.7600972719067585
+          }
+        },
+        "random": {
+          "trigger": 5.0,
+          "deadline": 12.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 5) implies (eventually[0:12](err < 1)))",
+          "suite_robustness": 0.111,
+          "activation": 1.0,
+          "distance": 0.182,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 0.77,
+            "min_robustness": -2.7600972719067585
+          }
+        },
+        "falsifier": {
+          "robustness": -3.39,
+          "scenario": "v0_kmh=96.2, target_kmh=62.8, grade_pct=8.0, t_hill=29.6, hill_len=17.5"
+        }
+      },
+      {
+        "round": 1,
+        "suite_size": 9,
+        "simulations": 180,
+        "cegis": {
+          "trigger": 5.0,
+          "deadline": 18.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 5) implies (eventually[0:18](err < 1)))",
+          "suite_robustness": 0.273,
+          "activation": 1.0,
+          "distance": 0.588,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 0.9933333333333333,
+            "min_robustness": -0.6982947077485306
+          }
+        },
+        "random": {
+          "trigger": 5.0,
+          "deadline": 15.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 5) implies (eventually[0:15](err < 1)))",
+          "suite_robustness": 0.273,
+          "activation": 1.0,
+          "distance": 0.405,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 0.9433333333333334,
+            "min_robustness": -2.360854410320556
+          }
+        },
+        "falsifier": {
+          "robustness": -3.391,
+          "scenario": "v0_kmh=96.2, target_kmh=60.0, grade_pct=8.0, t_hill=20.0, hill_len=20.0"
+        }
+      },
+      {
+        "round": 2,
+        "suite_size": 10,
+        "simulations": 360,
+        "cegis": {
+          "trigger": 12.0,
+          "deadline": 10.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 12) implies (eventually[0:10](err < 1)))",
+          "suite_robustness": 0.072,
+          "activation": 0.6,
+          "distance": 0.875,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 0.7966666666666666,
+            "min_robustness": -4.230901358121244
+          }
+        },
+        "random": {
+          "trigger": 5.0,
+          "deadline": 15.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 5) implies (eventually[0:15](err < 1)))",
+          "suite_robustness": 0.273,
+          "activation": 1.0,
+          "distance": 0.405,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 0.9433333333333334,
+            "min_robustness": -2.360854410320556
+          }
+        },
+        "falsifier": {
+          "robustness": -5.782,
+          "scenario": "v0_kmh=70.0, target_kmh=120.0, grade_pct=7.5, t_hill=27.9, hill_len=15.0"
+        }
+      },
+      {
+        "round": 3,
+        "suite_size": 11,
+        "simulations": 540,
+        "cegis": {
+          "trigger": 5.0,
+          "deadline": 25.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 5) implies (eventually[0:25](err < 1)))",
+          "suite_robustness": 0.177,
+          "activation": 1.0,
+          "distance": 0.916,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 1.0,
+            "min_robustness": 0.41910719676857866
+          }
+        },
+        "random": {
+          "trigger": 5.0,
+          "deadline": 15.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 5) implies (eventually[0:15](err < 1)))",
+          "suite_robustness": 0.273,
+          "activation": 0.909,
+          "distance": 0.405,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 0.9433333333333334,
+            "min_robustness": -2.360854410320556
+          }
+        },
+        "falsifier": {
+          "robustness": -0.413,
+          "scenario": "v0_kmh=100.0, target_kmh=60.0, grade_pct=1.6, t_hill=25.2, hill_len=17.8"
+        }
+      },
+      {
+        "round": 4,
+        "suite_size": 12,
+        "simulations": 720,
+        "cegis": {
+          "trigger": 5.0,
+          "deadline": 30.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 5) implies (eventually[0:30](err < 1)))",
+          "suite_robustness": 0.273,
+          "activation": 1.0,
+          "distance": 1.099,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 1.0,
+            "min_robustness": 0.4810954758021069
+          }
+        },
+        "random": {
+          "trigger": 5.0,
+          "deadline": 15.0,
+          "tolerance": 1.0,
+          "formula": "always[0:45]((err > 5) implies (eventually[0:15](err < 1)))",
+          "suite_robustness": 0.273,
+          "activation": 0.917,
+          "distance": 0.405,
+          "vacuous": false,
+          "self_satisfying": false,
+          "heldout": {
+            "pass_rate": 0.9433333333333334,
+            "min_robustness": -2.360854410320556
+          }
+        },
+        "falsifier": {
+          "robustness": 0.253,
+          "scenario": "v0_kmh=100.0, target_kmh=60.0, grade_pct=0.0, t_hill=27.2, hill_len=7.8"
+        }
+      }
+    ],
+    "same_budget_random": {
+      "trigger": 6.0,
+      "deadline": 20.0,
+      "tolerance": 1.0,
+      "formula": "always[0:45]((err > 6) implies (eventually[0:20](err < 1)))",
+      "suite_robustness": 0.214,
+      "activation": 0.851,
+      "distance": 0.875,
+      "vacuous": false,
+      "self_satisfying": false,
+      "heldout": {
+        "pass_rate": 1.0,
+        "min_robustness": 0.49484025643526763
+      },
+      "suite_size": 908
+    },
+    "fresh_falsifier": {
+      "falsification_guided": {
+        "params": [
+          5.0,
+          30.0,
+          1.0
+        ],
+        "robustness": -0.413,
+        "scenario": "v0_kmh=100.0, target_kmh=60.0, grade_pct=7.0, t_hill=35.9, hill_len=12.5"
+      },
+      "same_budget_random": {
+        "params": [
+          6.0,
+          20.0,
+          1.0
+        ],
+        "robustness": 0.409,
+        "scenario": "v0_kmh=100.0, target_kmh=103.3, grade_pct=2.2, t_hill=31.3, hill_len=5.6"
+      }
+    }
+  }
+}
